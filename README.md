@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://www.inverseparadox.com/wp-content/uploads/2026/12/github-profile-readme-banner-2560x640-2-2048x512-1.png" alt="Inverse Paradox - Plugins and tools for WordPress, WooCommerce &amp; More" width="100%">
+</p>
+
 # Clean-Duplicate-Meta-Keys
 
 <h2>Background</h2>
